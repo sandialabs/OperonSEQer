@@ -9,6 +9,9 @@ OperonSEQer takes RNA-sequencing data and transforms to output a Kruskal-Wallis 
 OperonSEQer is designed to be run on Linux or Mac platforms and requires Python 3.7 or greater. 
 See setup.py file for specific requirements (they will be automatically installed if the protocol below is followed, but can also be installed manually)
 
+NOTE: If the RF.p file from the repo isn't working, please download the RF.p file from the following location: 
+https://drive.google.com/file/d/1FVCuHcQWX2pSnVBA-jfTwY2df3EuS1M2/view?usp=sharing
+
 ## Install
 
 It is highly recommended to install OperonSEQer in a virtual environment such as conda:
